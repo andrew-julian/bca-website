@@ -1,0 +1,6 @@
+# Cloudflare Pages routing
+# Static pages are served via folder/index.html structure - no redirects needed
+# Keep these as fallbacks for any old links
+/candidates/bleazby  /candidates/local-schools  301
+/candidates/boyd     /candidates/building-permits  301
+/candidates/castlefield  /candidates/public-health-clinics  301
